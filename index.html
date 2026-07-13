@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO / meta (Croatian copy kept as-is) -->
+  <title>Inmont Project d.o.o. — Pouzdana montaža za dugotrajna rješenja</title>
+  <meta name="description" content="Inmont Project d.o.o. — pouzdana montaža za dugotrajna rješenja. Montaža trgovačke opreme i namještaja: trgovine, interijeri, POS i reklamni prostori." />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Inmont Project d.o.o. — Pouzdana montaža za dugotrajna rješenja" />
+  <meta property="og:description" content="Pouzdana montaža za dugotrajna rješenja. Trgovine, interijeri, POS i reklamni prostori." />
+
+  <!-- Favicon (placeholder SVG mark) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts: Space Grotesk (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Scroll-progress indicator -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient background: grid mesh + animated gradient blobs -->
+  <div class="bg-fx" aria-hidden="true">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="blob blob--3"></div>
+  </div>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Glavna navigacija">
+      <a class="brand" href="index.html" aria-label="Inmont Project d.o.o. — početna">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+          <defs>
+            <linearGradient id="bm" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)"/>
+          <rect x="16" y="16" width="5" height="32" rx="2.5" fill="url(#bm)"/>
+          <path d="M28 48 V16 l8 12 8-12 V48" fill="none" stroke="url(#bm)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Inmont Project d.o.o.</span>
+      </a>
+
+      <button class="nav__toggle" aria-label="Otvori izbornik" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+      </button>
+
+      <ul class="nav__links" id="primary-nav">
+        <li><a href="index.html" class="is-active">Početna</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow reveal">Inmont Project d.o.o.</p>
+        <h1 class="reveal" style="--delay:.05s">
+          <span class="gradient-text">Pouzdana montaža</span><br />
+          za dugotrajna rješenja
+        </h1>
+        <p class="lead reveal" style="--delay:.12s">
+          Brza i precizna montaža trgovačke opreme i namještaja — od prve ideje
+          do potpuno spremnog prodajnog prostora.
+        </p>
+        <div class="hero__cta reveal" style="--delay:.18s">
+          <a href="kontakt.html" class="btn btn--primary">
+            Kontaktirajte nas
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#podrucja" class="btn btn--ghost">Područja rada</a>
+        </div>
+
+        <!-- Small factual strip (uses existing company facts only) -->
+        <div class="hero__meta reveal" style="--delay:.24s">
+          <span><strong>7</strong>&nbsp;država djelovanja</span>
+          <span><strong>4</strong>&nbsp;područja rada</span>
+          <span><strong>07–16h</strong>&nbsp;radno vrijeme</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== AREAS OF WORK ===================== -->
+    <section class="section" id="podrucja">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Područja rada</p>
+          <h2>Gdje radimo</h2>
+        </div>
+
+        <div class="areas__grid">
+
+          <!-- 1. Trgovine -->
+          <article class="area-card reveal">
+            <span class="area-card__index">01</span>
+            <span class="area-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 9l1.5-5h15L21 9"/><path d="M3 9v11h18V9"/><path d="M3 9h18"/><path d="M9 20v-6h6v6"/>
+              </svg>
+            </span>
+            <h3>Trgovine</h3>
+          </article>
+
+          <!-- 2. Interijeri -->
+          <article class="area-card reveal" style="--delay:.06s">
+            <span class="area-card__index">02</span>
+            <span class="area-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 18v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path d="M4 14h16"/><path d="M6 18v2M18 18v2"/><path d="M7 10V8a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/>
+              </svg>
+            </span>
+            <h3>Interijeri</h3>
+          </article>
+
+          <!-- 3. POS -->
+          <article class="area-card reveal" style="--delay:.12s">
+            <span class="area-card__index">03</span>
+            <span class="area-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M7 8h6M7 11h3"/>
+              </svg>
+            </span>
+            <h3>POS</h3>
+          </article>
+
+          <!-- 4. Reklamni prostori -->
+          <article class="area-card reveal" style="--delay:.18s">
+            <span class="area-card__index">04</span>
+            <span class="area-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 11v2a1 1 0 0 0 1 1h3l6 4V6L7 10H4a1 1 0 0 0-1 1Z"/><path d="M16 9a3 3 0 0 1 0 6"/><path d="M19 7a6 6 0 0 1 0 10"/>
+              </svg>
+            </span>
+            <h3>Reklamni prostori</h3>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="section" id="galerija">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Galerija</p>
+          <h2>Naši projekti</h2>
+          <p class="lead">Pogledajte neke od naših projekata.</p>
+        </div>
+
+        <!--
+          Placeholder images via picsum.photos with fixed seeds + varied
+          aspect ratios for a masonry feel. Swap the src / data-full for the
+          real project photos later (keep loading="lazy" and the alt text).
+        -->
+        <div class="gallery">
+          <figure class="gallery__item reveal" tabindex="0" role="button" aria-label="Otvori sliku projekta 1"
+                  data-full="https://picsum.photos/seed/inmont1/1200/1500">
+            <img src="https://picsum.photos/seed/inmont1/600/750" width="600" height="750" loading="lazy" alt="Projekt montaže — trgovina" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.05s" tabindex="0" role="button" aria-label="Otvori sliku projekta 2"
+                  data-full="https://picsum.photos/seed/inmont2/1200/900">
+            <img src="https://picsum.photos/seed/inmont2/600/450" width="600" height="450" loading="lazy" alt="Projekt montaže — interijer" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.1s" tabindex="0" role="button" aria-label="Otvori sliku projekta 3"
+                  data-full="https://picsum.photos/seed/inmont3/1200/1400">
+            <img src="https://picsum.photos/seed/inmont3/600/700" width="600" height="700" loading="lazy" alt="Projekt montaže — POS oprema" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" tabindex="0" role="button" aria-label="Otvori sliku projekta 4"
+                  data-full="https://picsum.photos/seed/inmont4/1200/1000">
+            <img src="https://picsum.photos/seed/inmont4/600/500" width="600" height="500" loading="lazy" alt="Projekt montaže — reklamni prostor" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.05s" tabindex="0" role="button" aria-label="Otvori sliku projekta 5"
+                  data-full="https://picsum.photos/seed/inmont5/1200/1500">
+            <img src="https://picsum.photos/seed/inmont5/600/750" width="600" height="750" loading="lazy" alt="Projekt montaže — trgovina" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.1s" tabindex="0" role="button" aria-label="Otvori sliku projekta 6"
+                  data-full="https://picsum.photos/seed/inmont6/1200/850">
+            <img src="https://picsum.photos/seed/inmont6/600/425" width="600" height="425" loading="lazy" alt="Projekt montaže — interijer" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" tabindex="0" role="button" aria-label="Otvori sliku projekta 7"
+                  data-full="https://picsum.photos/seed/inmont7/1200/1300">
+            <img src="https://picsum.photos/seed/inmont7/600/650" width="600" height="650" loading="lazy" alt="Projekt montaže — POS oprema" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.05s" tabindex="0" role="button" aria-label="Otvori sliku projekta 8"
+                  data-full="https://picsum.photos/seed/inmont8/1200/1100">
+            <img src="https://picsum.photos/seed/inmont8/600/550" width="600" height="550" loading="lazy" alt="Projekt montaže — reklamni prostor" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+
+          <figure class="gallery__item reveal" style="--delay:.1s" tabindex="0" role="button" aria-label="Otvori sliku projekta 9"
+                  data-full="https://picsum.photos/seed/inmont9/1200/1500">
+            <img src="https://picsum.photos/seed/inmont9/600/750" width="600" height="750" loading="lazy" alt="Projekt montaže — trgovina" />
+            <span class="view-hint">Pogledaj</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col">
+          <div class="footer__brand">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.14)"/>
+              <rect x="16" y="16" width="5" height="32" rx="2.5" fill="url(#bm)"/>
+              <path d="M28 48 V16 l8 12 8-12 V48" fill="none" stroke="url(#bm)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Inmont Project d.o.o.
+          </div>
+          <p style="color:var(--text-dim);max-width:34ch;">Pouzdana montaža za dugotrajna rješenja.</p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Kontakt</h4>
+          <p><a href="mailto:info@in-mont.org">info@in-mont.org</a></p>
+          <p><a href="tel:+385998375375">+385 99 8375375</a></p>
+          <p><a href="tel:+4917661168392">+49 1766 1168392</a></p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Adresa</h4>
+          <p>Hrastelnica 78A, 44000 Sisak</p>
+          <p>OIB: 02103141574</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026. All rights reserved.</span>
+        <span>Inmont Project d.o.o.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX (shared by gallery) ===================== -->
+  <div class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pregled slike">
+    <button class="lightbox__btn lightbox__close" aria-label="Zatvori">&times;</button>
+    <button class="lightbox__btn lightbox__prev" aria-label="Prethodna slika">&#8249;</button>
+    <img class="lightbox__img" src="" alt="" />
+    <button class="lightbox__btn lightbox__next" aria-label="Sljedeća slika">&#8250;</button>
+    <div class="lightbox__counter" aria-hidden="true"></div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
